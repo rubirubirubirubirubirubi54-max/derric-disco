@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derric Disco - Professional Music Site</title>
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            color: #fff;
+            overflow-x: hidden;
+            background: linear-gradient(45deg, #1e3c72, #2a5298); /* Fallback gradient in blues */
+        }
+        
+        /* Full-screen background with disco lights effect */
+        .background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('derric-disco-bg.jpg'); /* Replace with your generated image path */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            z-index: -1;
+        }
+        
+        /* Pulsating lights overlay (simulates disco balls and neon) */
+        .lights {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 50%, rgba(255, 0, 150, 0.3) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, rgba(0, 255, 255, 0.3) 0%, transparent 50%),
+                        radial-gradient(circle at 40% 80%, rgba(255, 255, 0, 0.3) 0%, transparent 50%);
+            animation: pulse 3s ease-in-out infinite alternate;
+            z-index: -1;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        
+        /* Header with site name and nav */
+        header {
+            position: relative;
+            z-index: 1;
+            padding: 20px;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.5); /* Semi-transparent overlay for readability */
+            backdrop-filter: blur(5px);
+        }
+        h1 {
+            font-size: 3em;
+            text-shadow: 0 0 10px #ff00ff, 0 0 20px #00ffff;
+            color: #ffd700; /* Gold */
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
+        nav li {
+            margin: 0 20px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ff00ff; /* Pink */
+        }
+        
+        /* Main content sections */
+        main {
+            position: relative;
+            z-index: 1;
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        section {
+            margin-bottom: 50px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+        }
+        h2 {
+            color: #00ffff; /* Electric blue */
+            margin-bottom: 20px;
+        }
+        .track-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .track {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .track h3 {
+            color: #ffd700;
+        }
+        
+        /* Footer */
+        footer {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.8);
+        }
+        
+        /* Responsive design */
+        @media (max-width: 768px) {
+            h1 { font-size: 2em; }
+            nav ul { flex-direction: column; }
+            .track-list { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="background"></div>
+    <div class="lights"></div>
+    
+    <header>
+        <h1>Derric Disco</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#tracks">Tracks</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="home">
+            <h2>Welcome to Derric Disco</h2>
+            <p>Immerse yourself in the ultimate disco experience with pulsating lights, futuristic vibes, and electrifying beats. Dance like the girl in the background—headphones on, energy high!</p>
+        </section>
+        
+        <section id="tracks">
+            <h2>Featured Tracks</h2>
+            <div class="track-list">
+                <div class="track">
+                    <h3>Disco Fever</h3>
+                    <p>A high-energy remix with neon lights in mind.</p>
+                    <audio controls>
+                        <source src="placeholder.mp3" type="audio/mpeg"> <!-- Replace with actual track URL -->
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+                <div class="track">
+                    <h3>Electric Groove</h3>
+                    <p>Futuristic disco beats for the dance floor.</p>
+                    <audio controls>
+                        <source src="placeholder.mp3" type="audio/mpeg">
+                        Your browser does not support the audio element.
+                    </audio>
+                </div>
+                <!-- Add more tracks as needed -->
+            </div>
+        </section>
+        
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Derric Disco is your go-to hub for professional music production, remixes, and disco-inspired vibes. Inspired by the dancing energy of our background muse, we bring the party to your screen.</p>
+        </section>
+        
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Reach out for collaborations or bookings: <a href="mailto:info@derricdisco.com" style="color: #ff00ff;">info@derricdisco.com</a></p>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2023 Derric Disco. All rights reserved. Built with disco lights and dance energy.</p>
+    </footer>
+    
+    <script>
+        // Simple JS for smooth scrolling (optional enhancement)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
